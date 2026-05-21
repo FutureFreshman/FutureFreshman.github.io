@@ -1,0 +1,109 @@
+body {
+    background-color: #f4f3ee;
+    text-align: center;
+    font-family: Nunito Sans;
+    margin: 0;
+    padding: 0;   
+}
+
+h1, h2, h3, h4, p, ol{
+    margin-left: 60px;
+    margin-right: 60px;
+    color: #463f3a;
+}
+
+p{
+    line-height: 2.0;
+    max-width: 800px;
+    margin:auto;
+}
+
+img:hover{
+    transform:scale(1.02);
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #1b263b;
+    position: sticky;
+
+}
+
+ul li{
+    top: 0;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    gap: 30px;
+}
+
+ul li a:hover{
+    background-color: #4a4e69;
+    transition: 0.2s;
+}
+
+ul li a{
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration:none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600; 
+}
+
+
+h1{
+    color: #3F292B;
+    text-align: center;
+    font-size: 70px;
+}
+
+h3{
+    color: #463f3a;
+}
+
+img{
+    width: 40%;
+    border-radius: 10px;
+    border-color: black;
+    transition:0.3s;
+}
+
+.topheading{
+    margin:auto;
+    margin-top: 0px;
+    background-repeat: no-repeat;
+    background-size: cover ;
+    text-align: center;
+    vertical-align: middle;
+    padding: 300px 30px;
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("alternativedataanalysishomepg.jpg");
+}
+
+.topheading h1{
+    color: white;
+}
+
+.topheading h3{
+    color: white;
+}
+
+
+
+.explanation{
+    background: #778da9;
+    width: 35%;
+    margin: 20px auto;
+    border-radius: 50px;
+    text-align:center;
+    padding: 30px;
+}
+
+.explanation p{
+    color: white;
+}

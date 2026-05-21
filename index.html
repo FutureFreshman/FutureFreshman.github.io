@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavya's Data Visualization</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Mandali&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class = "topheading">
+    <h1>
+        Decolonization and Democracy
+    </h1>
+    <h3> A Project by Bhavya Thakur </h3>
+    
+    </div>
+    <ul> 
+        <li> <a class = "active" href = "#home"> Home </a></li>
+        <li> <a  href = "datacard.html"> Dataset Info </a></li>
+    </ul>
+    <h2> Data and Project Overview
+    </h2>
+
+<p> My product sought to investigate the relationship between the date/year of decolonization and the strength of a country’s democracy. For this project, I focused on non-European countries, and countries that were colonized by a European colonial power. For more information on the two datasets I used and combined to conduct this research, you may access the “Dataset Info” page on the navigation bar above. 
+
+This study was first conducted by addressing the big question of how does the exact date a country gained independence relate to the freedom and fairness of their elections in the present day. The hypothesis was that the earlier that a country was founded, the stronger their democracy would be and thus more fair their electoral system would be. However, this study led into further research and questions, such as, but not limited to, how does the previous colonial power play a role in this democracy's strength, and additionally, how is world region or continent a factor. 
+
+Below are visualizations that depict the strongest relationships found. Much of the data did not yield results, but there were some faint and specific patterns. The graphs and the explanations should elaborate on these findings.
+
+Note that democracy strength was measured using World in Data’s fairly reliable electoral democracy index. More information on that, once again, is in the Dataset Info page. 
+</p>
+
+
+    <h4> Key Questions:</h4>
+<ol> 
+<li>How many years after decolonization is the democracy index the highest, per average? per region?
+</li><li>How do democracy indices in former European colonies located in Asia vs. in Americas compare? how do countries with different European colonizers (britain, france, belgium) compare?
+</li><li>How did major world events (i.e. WW2, decolonization movements postwar, etc.)impact the democracy index? are there any dates that disrupt the democracy indices?</li></ol>
+   <h4> Visualization 1</h4>
+<img src = "democracyindexbyregion.png" alt = "democracy index by region"> 
+<div class = "explanation">
+<p> This is purely using Datasetone; we see that Asia and Africa constitute the low democracy index, high count countries, while since there are far less in Oceania and South America, those are less visible but South America is still in the below-0.4 range.</p>
+</div>
+<h4> Visualization 2</h4>
+<img src = "DemocracyIndexbyYearofSubordinationAll.png" alt = "democracy index by year of subordination">
+<h4> Visualization 3</h4>
+<p> This is the same visualiation as number 2, but this time only for former UK colonies.</p>
+<img src="UnitedKingdomDemIndex.png" alt = "Former United Kingdom Colonies by Democracy Index and Year">
+<br>
+<br>
+<p> So far, my findings have been slightly scattered, 
+    but there are time ranges in which it is clear the chronology affects democracy strength. 
+    For example, recently independent ex-colonies, who gained sovereingty in the late 20th century, have notably low indices, 
+    because they have not had much time. 
+    However, so far, the data has not given a clear answer, and perhaps it necessitates a less broad and deeper look into specific centuries. 
+    I am sure within the context of specific centuries, I can see better trends than what I saw over a multi century snapshot. 
+    A limitation of my data is simply that it might have bias -- it is one source deciding the democracy index, 
+    something very hard to quantify, and so my analysis is based on this data's accuracy and factual basis. 
+    Also, it is hard to generalize a continent as having a specific trend; for example, decolonization in East Asia is and was very, 
+    very, different from decolonization in South Asia; that is another possible limit/drawback. 
+    Also in terms of next steps, new kinds of data representations like heatmaps would be fun to look at, 
+    or doing a regression on my data, though right now it may be hard because it is not clean. 
+    I may have to also use other democracy index datasets, because they may vary and double checking democracy indices is valuable.
+    Maybe I will reduce democracy index values to one per country in year of last subordination rather than many. 
+    Further, I should look at variables such as GDP and compare them with the year of decolonization and democracy index 
+    for a broader look at the strength of the country, though that would require using another dataset. 
+    I should also look into how historical trends (big events like WW2 or big decolonization periods like post-WW2) 
+    affect the data to provide a historical explanation for my data.More questions to explore and additional notes:
+
+
+- how many years after decolonization is the democracy index the highest, per average? per region?
+- how do democracy indices in former European colonies located in Asia vs. in Americas compare? how do countries with different European colonizers (britain, france, belgium) compare?
+- How did major world events such as World War 2 impact the democracy index? are there any dates that disrupt the democracy indices?
+- original govt when decolonize: how does it affect democracy index</p>
+    
+</body>
+</html>
